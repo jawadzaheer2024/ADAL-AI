@@ -22,6 +22,21 @@ The application combines **Artificial Intelligence**, secure authentication, and
 
 > **Disclaimer:** ADAL AI provides informational guidance only and is **not a substitute for professional legal advice** from a licensed lawyer.
 
+## 🌐 Live Demo
+
+Experience **ADAL AI** in action without any local setup.
+
+<p align="center">
+  <a href="https://huggingface.co/spaces/jawad-zaheer2024/Adal-AI" target="_blank">
+    <img src="https://img.shields.io/badge/🚀%20Launch%20ADAL%20AI-Live%20Demo-blue?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
+
+🔗 **Live Application:**  
+https://huggingface.co/spaces/jawad-zaheer2024/Adal-AI
+
+> Try the live demo to explore AI-powered legal assistance for Pakistani laws directly in your browser. :contentReference[oaicite:0]{index=0}
+
 ---
 
 # 🎯 Objectives
